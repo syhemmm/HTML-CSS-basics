@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+
+}
+
+footer{
+    display: none;
+}
+
+nav{
+    position: absolute;
+    margin: 0;
+    bottom: 0;
+    left: 0; /* assure que le menu par la gauche*/
+    text-align: center;
+    /*bordures*/
+    border-top: 1em solid yellow;
+    border-bottom: 1em solid red;
+    width: 100%;
+    background-color: orange;
+   
+    
+}
+
+nav li {
+     display:inline-block;
+}
+
+nav li  img{
+    opacity: 50%;
+    width: 50px;
+    margin-top: 50px;  
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-bottom: 0;
+    /* Animation du RETOUR à la normale (Question 8) */
+    /* Quand on enlève la souris, cela prend 0.1 seconde */
+    transition: all 0.1s;
+}
+
+nav li img:hover{
+    opacity: 100%;
+    width: 100px;
+    margin: 0;
+    transition: all 0.4s;
+}

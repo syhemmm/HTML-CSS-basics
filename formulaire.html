@@ -1,0 +1,116 @@
+<!--Siham Ait Bennour-->
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Formulaire</title>
+        <link rel="stylesheet" type="text/css" media="screen" href="formulaire.css">
+    </head>
+    <body>
+        <h1>Mon premier Formulaire HTML5</h1>
+
+            <form>
+                <fieldset> 
+                    <legend>Vos données personnelles</legend>
+                 <p><label for="nom">Nom </label>
+                  <input type="text" name="nom" id="nom" placeholder="Votre nom" required>
+                 </p>
+
+                   <p><label for="Prénom">Prénom </label>
+                  <input type="text" name="prénom" id="prénom" placeholder="Votre Prénom">
+                 </p>
+
+                   <p><label for="Date">Date de naissance </label>
+                  <input type="date" name="Date" id="Date" value="2000-01-01" >
+                 </p>
+
+                 <fieldset>
+                  <legend>Lieu de naissance</legend>
+                
+                  <input type="radio" name="lieu" id="saint denis">
+                  <label for="saint denis"> Saint denis</label>
+                 
+                  <input type="radio" name="lieu" id="reste">
+                  <label for="reste">Le reste du monde</label>
+                  </fieldset>
+                 
+                  <fieldset>
+                    <legend>Option NSI au bac</legend>
+                    <input type="radio" name="nsi" id="oui">
+                    <label for="oui" name="nsi">oui</label>
+
+                    <input type="radio" name="nsi" id="non">
+                    <label for="non" name="nsi">non</label>
+                  </fieldset>
+
+                 <p><label for="adresse">Adresse postale</label>
+                 <textarea id="adresse" rows="2" cols="30" placeholder="Votre adresse"></textarea>
+                 </p>
+
+                 
+                 <p><label for="code" >Code postal</label>
+                 <input type="text" name="code" id="code" placeholder="93000" required pattern="[0-9]{5}" title="Code à 5 chiffres attendu"> </p>
+
+                 <p><label for="elec">Adresse electronique</label>
+                 <input type="email" name="elec" id="elec" placeholder="Votre adresse electronique">
+                </p>
+
+                <p>
+                    <label for="page" >page personnelle</label>
+                    <input type="url"  name="page" id="page" placeholder="votre page">
+                </p>
+
+                    <label for="tel">Téléphone portable :</label>
+                  <input 
+                            type="tel" 
+                            id="tel" 
+                            name="tel" 
+                            pattern="0[67][0-9]{8}" 
+                            title="Numéro à 10 chiffres sans espace et commençant par 06 ou 07" 
+                            placeholder="0612345678">
+                <p>
+                    <label for="semestre">Semestre</label>
+                    <select name="semestre" id="semestre">
+                        <option value="S1">S1</option>
+                         <option value="S2">S2</option>
+                        <option value="S3">S3</option>
+                        <option value="S4">S4</option>
+                        <option value="S5">S5</option>
+                        <option value="S6" selected>S6</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="niveau">Niveau en HTML</label>
+                    <input type="range" name="niveau" id="niveau" min="0" max="10" step="1" value="8"> 
+                </p>
+                 
+                <fieldset>
+                    <legend>Connaissances</legend>
+                    <p>
+                        <label for="html" >HTML</label>
+                        <input type="checkbox" name="connaissances" id="html" value="html" checked>
+                         <label for="css">CSS</label>
+                        <input type="checkbox" name="connaissances" id="css">
+                        <label for="form">Formulaires</label>
+                        <input type="checkbox" name="connaissances" id="form">
+                        <label for="java">JavaScript</label>
+                        <input type="checkbox" name="connaissances" id="java">
+                    </p>
+                </fieldset>
+
+                <p>
+                   <button type="submit">Envoyer</button>
+                </p>
+
+                    <button type="reset">Reinitialiser</button>
+                
+                  
+                  </fieldset>
+
+            </form>
+
+            <footer>
+            <p>Formulaire réalisé dans le cadre du cours de développement Web </p>  </footer>
+    </body>
+</html>

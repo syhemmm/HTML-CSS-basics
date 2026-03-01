@@ -1,0 +1,46 @@
+header{
+    position: fixed;
+    text-align: center;
+    left: 0;
+    width: 100%;
+    top: 0;
+    height: 10%;
+    background-color: yellow;
+}
+
+nav{
+    position: fixed;
+    left: 0;
+    top: 10%;
+    width: 15%;
+    padding-top: 2%;
+    background-color: #c9a9fc;
+}
+
+footer{
+    position: fixed;
+    text-align: center;
+    left: 0;
+    width: 100%;
+    bottom: 0;
+    height: 6%;
+    border: none;
+    background-color:#f59ff1 ;
+}
+
+main{
+    background-color:#85ffba ;
+    padding-left: 1em;
+    padding-right: 1em;
+    border: 0cm;
+    position: absolute;
+    overflow: auto;
+    text-align: justify;
+    top: 10%;
+    left: 15%;
+    height: 84%;
+    width: calc(85% - 2em);
+}
+
+
+

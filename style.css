@@ -1,0 +1,12 @@
+
+ p {
+ color : #900;
+ background-color : yellow ;
+ border : solid black 1 px ;
+ }
+
+table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: center;
+        }

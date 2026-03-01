@@ -1,0 +1,2 @@
+- les paragraphes sont espacés probablement a cause du border de la stylesheet
+- je crois qu'il y a 6 niveaux

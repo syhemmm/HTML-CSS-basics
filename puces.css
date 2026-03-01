@@ -1,0 +1,53 @@
+body{
+    background-color:#eff3e4 ;
+}
+
+p{
+    text-align: justify;
+}
+
+h1{
+    font-style: italic  ;
+    color: #0c1735;
+}
+
+ol{
+    margin-left: 5em;
+}
+
+ol > li{
+    margin-top: 3em ;
+    color:blue;
+}
+
+ul > li{
+ list-style-type: none;
+ color : blue;
+}
+
+a{
+   color: #bbc8a6;
+}
+
+strong{
+    color: #3f8374;
+}
+
+li > strong{
+    color: #bbc8a6;
+    font-style: italic;
+    font-weight: bold;
+}
+
+li > a > strong {
+     color: #bbc8a6;
+    font-style: italic;
+    font-weight: bold;
+}
+
+
+footer > p{
+    font-size: x-small;
+    text-align: right;
+}
+

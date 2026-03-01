@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offre Alternance - CDC Informatique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Gris clair pour l'écran */
+            -webkit-print-color-adjust: exact;
+        }
+
+        /* Configuration A4 */
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 15mm; /* Marges d'impression */
+            margin: 20mm auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        /* Styles d'impression */
+        @media print {
+            body {
+                background: white;
+                margin: 0;
+            }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                width: 100%;
+                padding: 10mm; /* Marges légèrement réduites pour l'impression */
+            }
+            .no-print {
+                display: none !important;
+            }
+            /* Force les backgrounds en impression */
+            .bg-accent {
+                background-color: #f0f9ff !important;
+            }
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 40px;
+            height: 3px;
+            background-color: #2563eb; /* Bleu corporate */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Contrôles (cachés à l'impression) -->
+    <div class="no-print fixed top-4 right-4 z-50 flex gap-2">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded shadow transition flex items-center gap-2">
+            <i class="fas fa-print"></i> Imprimer / PDF
+        </button>
+    </div>
+
+    <!-- Page A4 -->
+    <div class="page text-slate-800">
+        
+        <!-- En-tête -->
+        <header class="border-b-2 border-slate-100 pb-6 mb-8 flex justify-between items-start">
+            <div class="w-2/3">
+                <h2 class="text-blue-600 font-bold uppercase tracking-wider text-sm mb-1">CDC Informatique</h2>
+                <h1 class="text-4xl font-extrabold text-slate-900 leading-tight">Concepteur Développeur</h1>
+                <p class="text-xl text-slate-500 mt-2 font-medium">Alternance (2 ans) • F/H</p>
+            </div>
+            <div class="w-1/3 text-right">
+                <!-- Placeholder Logo -->
+                <div class="inline-block bg-slate-900 text-white font-bold p-4 rounded-lg text-xl">
+                    CDC<span class="text-blue-400">INFO</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenu Principal : Grille 2 Colonnes -->
+        <div class="grid grid-cols-12 gap-8">
+
+            <!-- Colonne Gauche (Principale) -->
+            <div class="col-span-8">
+                
+                <!-- Description de l'offre -->
+                <section class="mb-8">
+                    <h3 class="text-xl font-bold text-slate-900 section-title">La Mission</h3>
+                    <p class="text-sm text-slate-600 mb-4 text-justify leading-relaxed">
+                        Au sein de la <strong>plateforme BDT</strong> et précisément à la "Ruche", vous intégrerez l'équipe <strong>HoneyNov</strong>.
+                    </p>
+                    <p class="text-sm text-slate-600 mb-4 text-justify leading-relaxed">
+                        Votre objectif sera de réaliser du <strong>développement Front/Back</strong> pour contribuer aux projets web de l'équipe, tout en respectant les normes et standards de l'entreprise. Vous créerez des produits répondant aux exigences métier dans un cadre méthodologique <strong>Agile SAFe</strong>.
+                    </p>
+                    
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-100 mt-4">
+                        <h4 class="font-bold text-slate-700 mb-2 text-sm">Environnement Technique</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-blue-700">Java</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-red-600">Angular</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-slate-600">Kafka</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-slate-600">Kubernetes</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-slate-600">Docker</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded text-xs font-semibold text-slate-600">HTML/CSS</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- À propos -->
+                <section class="mb-8">
+                    <h3 class="text-xl font-bold text-slate-900 section-title">L'Entreprise</h3>
+                    <p class="text-sm text-slate-600 mb-3 leading-relaxed">
+                        Filiale IT de la <strong>Caisse des Dépôts</strong>, CDC Informatique conçoit et pilote les services numériques au service de l'intérêt général.
+                    </p>
+                    <ul class="text-sm text-slate-600 space-y-2 mb-4">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span><strong>Projets à impact :</strong> Mon Compte Formation, Mon Parcours Handicap, Ma Retraite Publique.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span><strong>Bien-être :</strong> Labellisée <em>Happy Trainees</em> (5 ans consécutifs).</span>
+                        </li>
+                    </ul>
+                </section>
+                
+                 <!-- Why Join -->
+                 <section>
+                    <h3 class="text-xl font-bold text-slate-900 section-title">Pourquoi nous rejoindre ?</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 text-blue-600">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xs uppercase text-slate-700">Communautés</h4>
+                                <p class="text-xs text-slate-500">Green IT, Mix’IT, Elles Bougent.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 text-blue-600">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xs uppercase text-slate-700">Partage</h4>
+                                <p class="text-xs text-slate-500">Interventions écoles & Conférences (Devoxx, Big Data IA).</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Colonne Droite (Sidebar) -->
+            <div class="col-span-4 pl-4 border-l border-slate-100">
+                
+                <!-- Profil -->
+                <div class="mb-8">
+                    <h3 class="text-lg font-bold text-slate-900 mb-4">Profil Recherché</h3>
+                    
+                    <div class="mb-4">
+                        <p class="text-xs font-bold text-slate-400 uppercase mb-1">Formation</p>
+                        <p class="text-sm font-semibold text-slate-800">Étudiant(e) BAC+4</p>
+                    </div>
+
+                    <div class="mb-4">
+                        <p class="text-xs font-bold text-slate-400 uppercase mb-1">Contrat</p>
+                        <p class="text-sm font-semibold text-slate-800">Alternance de 2 ans</p>
+                    </div>
+
+                    <div class="mb-4">
+                        <p class="text-xs font-bold text-slate-400 uppercase mb-1">Compétences Clés</p>
+                        <ul class="text-sm text-slate-700 space-y-2">
+                            <li class="flex items-center gap-2"><i class="fab fa-java text-slate-400"></i> Java</li>
+                            <li class="flex items-center gap-2"><i class="fab fa-angular text-slate-400"></i> Angular</li>
+                            <li class="flex items-center gap-2"><i class="fab fa-html5 text-slate-400"></i> HTML / CSS</li>
+                            <li class="flex items-center gap-2"><i class="fab fa-css3 text-slate-400"></i> Tailwind CSS</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Labels -->
+                <div class="bg-blue-50 p-4 rounded-lg text-center mb-8 bg-accent">
+                    <div class="text-yellow-500 text-2xl mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-xs font-bold text-slate-700 uppercase mb-1">Recommandé à 95%</p>
+                    <p class="text-[10px] text-slate-500">sur Glassdoor</p>
+                    <div class="mt-3 pt-3 border-t border-blue-100">
+                         <span class="inline-block bg-white px-2 py-1 rounded border border-blue-100 text-xs font-bold text-blue-800">Happy Trainees</span>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="text-center">
+                    <p class="text-xs text-slate-500 mb-2">Prêt à relever le défi ?</p>
+                    <a href="#" class="block w-full bg-slate-900 text-white font-bold py-3 rounded text-sm hover:bg-slate-800 transition no-print">
+                        Demander un entretien
+                    </a>
+                    <div class="hidden print:block border-2 border-slate-800 p-2 rounded">
+                        <p class="text-xs font-bold">Contactez-nous pour un entretien</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-12 pt-6 border-t border-slate-100 text-center text-xs text-slate-400">
+            <p>CDC Informatique • Groupement d’Intérêt Economique • Filiale Caisse des Dépôts</p>
+            <p class="mt-1 italic">Innovation, engagement et bien-être riment avec excellence.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

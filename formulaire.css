@@ -1,0 +1,44 @@
+body{
+ font-family: sans-serif;
+}
+
+h1{
+color: #466e92;
+margin-top: 2em; 
+text-align: center;
+border-bottom: 10px solid #213857;
+}
+
+form > fieldset{
+    width : 50%;
+    margin-left: 25% ;
+    background-color: #d9d4bd ;
+    padding: 50px;
+}
+
+fieldset{
+    background-color: transparent; /* Pas de couleur de fond pour eux */
+    padding: 10px; /* Un petit espace standard, mais pas 50px ! */ 
+}
+
+legend{
+  text-transform: uppercase ;
+    }
+
+footer{
+ margin-top: 2em;
+ border-top: 5px solid #213857;
+ border-bottom:5px solid #213857;
+ text-align: center;
+ font-size: x-small;
+ background-color: #e9f3f6;
+ padding: 10px;
+    }
+
+    form > fieldset> p > label{
+        font-weight: bold;
+        width: 250px;
+        display: block;
+        float: left;
+
+    }
